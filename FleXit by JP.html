@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> FleXit by JP </title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Georgia', serif;
+}
+
+/* Header */
+header{
+    background:black;
+    color:#d4af37;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 10px 3%;
+    height: 80px;
+}
+.logo img{
+    height: 170px;
+    width: auto;
+    margin-left: -30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 3px;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* Hero Section */
+.hero{
+    background:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    color:black;
+    font-size:55px;
+}
+
+.hero span{
+    color:#d4af37;
+}
+
+.hero p{
+    margin:20px auto;
+    color:#444;
+    max-width:600px;
+    line-height:1.7;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#d4af37;
+    color:black;
+    padding:15px 35px;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:30px;
+}
+
+.btn:hover{
+    background:black;
+    color:#d4af37;
+}
+
+/* Products */
+.products{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.products h2{
+    font-size:40px;
+    color:black;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    gap:9.5px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:100px;
+    background:#fff;
+    border:1px solid #d4af37;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px #ddd;
+}
+
+.card img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card p{
+    color:#666;
+    padding:0 15px 20px;
+}
+
+/* About */
+.about{
+    background:#fafafa;
+    padding:80px 15%;
+    text-align:center;
+}
+
+.about h2{
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+    padding:70px;
+}
+
+.contact h2{
+    color:black;
+}
+
+/* Footer */
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:30px;
+    border-top:4px solid #d4af37;
+}
+
+footer span{
+    color:#d4af37;
+}
+    html {
+    scroll-behavior: smooth;
+}
+    header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+body {
+    padding-top: 80px;
+}
+
+
+section {
+    scroll-margin-top: 90px;
+}
+
+    .about{
+    text-align: justify;
+    line-height: 1.6;
+    padding: 10px;
+}
+    .whatsapp-float{
+
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="FleXit ">
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <h1>Luxury <span>Jewelry</span> Crafted With Elegance</h1>
+
+    <p>Beauty, Pleasure, and Quality FleX Essentials.</p>
+
+    <a href="ShopCollection.html" class="btn">Shop FleXit</a>
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+
+<h2>Featured Collection</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="FS1.jpg" alt="Gold Ring">
+<h4>Body Spray</h4>
+<p>18K gold ring with a timeless design.</p>
+</div>
+
+<div class="card">
+<img src="FS2.jpg" alt="Necklace">
+<h4>Diamond Necklace</h4>
+<p>Luxury handcrafted necklace for special moments.</p>
+</div>
+
+<div class="card">
+<img src="FS3.jpg" alt="Bracelet">
+<h4>Tripod Stand</h4>
+<p>Elegant bracelet designed for modern beauty.</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+<h2 style="text-align: center;">Our Story</h2>
+
+<p class="about">
+  Welcome to FleXit by JP.
+
+  At FleXit by JP, we believe that style, elegance, and confidence should be accessible to everyone. We are committed to providing carefully selected watches, eyewear, bags, makeup products, and female care essentials that combine quality, affordability, and sophistication.
+
+    <p class="about">
+  Whether you're shopping for personal use, restocking your business, or buying in bulk, our goal is to deliver products you can trust and a service you can rely on.
+    
+    <p class="about">
+  More than a supplier, we are a brand dedicated to helping our customers look good, feel confident, and stay ahead in style.
+  FleXit by JP — Where Style Meets Elegance.
+</p>
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Email: flexitbyjp@gmail.com</p>
+<p>Phone: 07043527264</p>
+
+</section>
+
+  <a href="https://wa.me/2347043527264" class="whatsapp-float" target="_blank">
+Chat on WhatsApp
+</a>
+<footer>
+<p>© 2026 <span>FleXit by JP</span> | Luxury in Every Detail</p>
+</footer>
+
+</body>

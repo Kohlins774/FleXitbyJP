@@ -1,0 +1,334 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="MW.css">  
+  <title>Watches</title>  
+</head>  
+<body>  
+
+  <!-- CART BUTTON IN HEADER -->
+  <div class="header">
+    <div class="cart-container">
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart <span id="cart-count" class="badge">0</span>
+        </button>
+
+        <!-- Cart Dropdown -->
+        <div id="cart-dropdown" class="cart-dropdown">
+            <h3>Your Cart</h3>
+            <div id="cart-dropdown-items"></div>
+            <div class="cart-actions">
+                <button id="clear-btn" onclick="clearCart()">Clear Cart</button>
+                <button id="book-btn" onclick="bookNowWhatsApp()">Buy Now</button>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <div class="notice" id="notice">Tap any product to add to cart</div>   
+
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW1.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW1.jpg', )">
+      <h2>Black Octagon Steel Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW2.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW2.jpg', )">
+      <h2>Gold Classic Stainless Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW3.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW3.jpg',)">
+      <h2>Mint Green Fashion Watch</h2>
+    </div>
+  </div>   
+  </div>   
+
+  
+    <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW4.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW4.jpg',)">
+      <h2>White Paint Splash Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW5.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW5.jpg',)">
+      <h2>Vintage Brown Leather Skeleton Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW6.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Lip Oil', 'MW6.jpg',)">
+      <h2>White Marble Pattern Watch</h2>
+    </div>
+  </div>   
+  </div>
+  
+  
+    <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW7.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW7.jpg',)">
+      <h2>Black Minimalist Steel Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW8.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW8.jpg',)">
+      <h2>Blue Poedagar Stainless Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW9.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 3', 'MW9.jpg',)">
+      <h2>Black Poedagar Stainless Watch</h>
+    </div>
+  </div>   
+  </div>
+  
+  
+      <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW10.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW10.jpg',)">
+      <h2>Silver White Dial Poedagar Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW11.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW11.jpg',)">
+      <h2>Green Dial Poedagar Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW12.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 3', 'MW12.jpg',)">
+      <h2>Gold Blue Dial Poedagar Watch</h2>
+    </div>
+  </div>   
+  </div>
+  
+
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW13.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW13.jpg',)">
+      <h2>Black Pin Time Chronograph</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW14.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW14.jpg',)">
+      <h2>Red Pin Time Chronograph</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW15.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW15.jpg',)">
+      <h2>Black & Silver Pin Time Chronograph</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW16.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW16.jpg',)">
+      <h2>Black & Yellow Pin Time Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW17.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW17.jpg',)">
+      <h2>Rose Gold Pin Time Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW18.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW18.jpg',)">
+      <h2>Michael Kors Couple Watch Set</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW19.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW19.jpg',)">
+      <h2>Michael Kors Tortoise Chronograph
+      </h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW20.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW20.jpg',)">
+      <h2>Michael Kors Black Chronograph</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW21.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW21.jpg',)">
+      <h2>Michael Kors Blush Gold Chronograph</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW22.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW22.jpg',)">
+      <h2>Black Hublot-Inspired Luxury Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW23.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW23.jpg',)">
+      <h2>Silver G-Shock Sport Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW24.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW24.jpg', )">
+      <h2>Blue G-Shock Sport Watch</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW25.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW25.jpg',)">
+      <h2>Retro Square Silicone Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW26.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW26.jpg',)">
+      <h2>Orange G-Shock Sport Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW27.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW27.jpg',)">
+      <h2>Black G-Shock Sport Watch</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW28.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW28.jpg', )">
+      <h2>Classic White Dial Silicone Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW29.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW29.jpg',)">
+      <h2>Executive Black Leather Watch</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW30.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW30.jpg',)">
+      <h2>Navigator Blue Chronograph</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW31.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW31.jpg',)">
+      <h2>Midnight Black Chronograph</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW32.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW32.jpg',)">
+      <h2>Casio Classic Gift Set</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW33.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW33.jpg',)">
+      <h2>Vintage Skeleton Leather Watch</h2>
+    </div>
+  </div>   
+  </div>   
+  
+  
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MW34.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MW34.jpg', )">
+      <h2>Crystal Skeleton Leather Watch</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MW35.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW35.jpg',)">
+      <h2>Copper Heritage Leather Watch
+      </h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MW36.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MW36.jpg',)">
+      <h2>Zhuoheng Premium Leather Watch</h2>
+    </div>
+  </div>   
+  </div>   
+  
+ 
+  
+  
+  <div id="image-modal" class="modal">  
+    <span class="close">&times;</span>  
+    <img id="modal-image" src="" alt="Modal Image">  
+    <div id="modal-overlay-content"></div>  
+  </div>  
+  
+  <div class="toast" id="toast">Added to cart ✔</div>  
+  
+  <script src="FleXit.js"></script> 
+</body>  
+</html>

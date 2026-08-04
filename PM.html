@@ -1,0 +1,139 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="MW.css">  
+  <title>Pedi & Mani</title>  
+</head>  
+<body>  
+
+  <!-- CART BUTTON IN HEADER -->
+  <div class="header">
+    <div class="cart-container">
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart <span id="cart-count" class="badge">0</span>
+        </button>
+
+        <!-- Cart Dropdown -->
+        <div id="cart-dropdown" class="cart-dropdown">
+            <h3>Your Cart</h3>
+            <div id="cart-dropdown-items"></div>
+            <div class="cart-actions">
+                <button id="clear-btn" onclick="clearCart()">Clear Cart</button>
+                <button id="book-btn" onclick="bookNowWhatsApp()">Buy Now</button>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <div class="notice" id="notice">Tap any product to add to cart</div>   
+
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="PM1.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'PM1.jpg',)">
+      <h2>UV/LED Nail Lamp</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="PM2.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'PM2.jpg',)">
+      <h2>UV/LED Nail Lamp (boxed)</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="PM3.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'PM3.jpg',)">
+      <h2>Gel Nail Polish Display</h2>
+    </div>
+  </div>   
+  </div>   
+
+  
+    <div class="image-grid">   
+  <div class="image-item">
+    <img src="PM4.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'F4.jpg',)">
+      <h2>Ombre Press-On Nails</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="PM5.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'F5.jpg',)">
+      <h2>Manicure Leather Hand Pillow</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="PM6.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Lip Oil', 'PM6.jpg',)">
+      <h2>Cordless UV Nail Lamp</h2>
+    </div>
+  </div>   
+  </div>
+  
+  
+    <div class="image-grid">   
+  <div class="image-item">
+    <img src="PM7.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'PM7.jpg',)">
+      <h2>Nail Art Rhinestone</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="PM8.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'PM8.jpg',)">
+      <h2>Cordless UV/LED Lamp (boxed)</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="PM9.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 3', 'PM9.jpg',)">
+      <h2>Cuticle Nipper</h2>
+    </div>
+  </div>   
+  </div>
+  
+  
+      <div class="image-grid">   
+  <div class="image-item">
+    <img src="PM10.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'PM10.jpg',)">
+      <h2>Cuticle Pusher</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="PM11.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'PM11.jpg',)">
+      <h2></h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="PM12.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 3', 'PM12.jpg',)">
+      <h2></h2>
+      
+    </div>
+  </div>   
+  </div>
+  
+
+  <div id="image-modal" class="modal">  
+    <span class="close">&times;</span>  
+    <img id="modal-image" src="" alt="Modal Image">  
+    <div id="modal-overlay-content"></div>  
+  </div>  
+  
+  <div class="toast" id="toast">Added to cart ✔</div>  
+  
+  <script src="FleXit.js"></script> 
+</body>  
+</html>

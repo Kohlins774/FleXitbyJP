@@ -1,0 +1,69 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="MW.css">  
+  <title>Jewelries</title>  
+</head>  
+<body>  
+
+  <!-- CART BUTTON IN HEADER -->
+  <div class="header">
+    <div class="cart-container">
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart <span id="cart-count" class="badge">0</span>
+        </button>
+
+        <!-- Cart Dropdown -->
+        <div id="cart-dropdown" class="cart-dropdown">
+            <h3>Your Cart</h3>
+            <div id="cart-dropdown-items"></div>
+            <div class="cart-actions">
+                <button id="clear-btn" onclick="clearCart()">Clear Cart</button>
+                <button id="book-btn" onclick="bookNowWhatsApp()">Buy Now</button>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <div class="notice" id="notice">Tap any product to add to cart</div>   
+
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="MJ1.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'MJ1.jpg',)">
+      <h2>Silver Clover Diamond Ring</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="MJ2.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MJ2.jpg',)">
+      <h2>Iced Pavé Square Ring</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="MJ3.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'MJ3.jpg',)">
+      <h2>Square Halo Solitaire Ring</h2>
+    </div>
+  </div>   
+  </div>   
+
+  
+    
+    
+
+  <div id="image-modal" class="modal">  
+    <span class="close">&times;</span>  
+    <img id="modal-image" src="" alt="Modal Image">  
+    <div id="modal-overlay-content"></div>  
+  </div>  
+  
+  <div class="toast" id="toast">Added to cart ✔</div>  
+  
+  <script src="FleXit.js"></script> 
+</body>  
+</html>

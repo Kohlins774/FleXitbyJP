@@ -1,0 +1,92 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="MW.css">  
+  <title>Jewelries</title>  
+</head>  
+<body>  
+
+  <!-- CART BUTTON IN HEADER -->
+  <div class="header">
+    <div class="cart-container">
+        <button class="cart-btn" onclick="toggleCart()">
+            🛒 Cart <span id="cart-count" class="badge">0</span>
+        </button>
+
+        <!-- Cart Dropdown -->
+        <div id="cart-dropdown" class="cart-dropdown">
+            <h3>Your Cart</h3>
+            <div id="cart-dropdown-items"></div>
+            <div class="cart-actions">
+                <button id="clear-btn" onclick="clearCart()">Clear Cart</button>
+                <button id="book-btn" onclick="bookNowWhatsApp()">Buy Now</button>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <div class="notice" id="notice">Tap any product to add to cart</div>   
+
+  <div class="image-grid">   
+  <div class="image-item">
+    <img src="WW1.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'WW1.jpg',)">
+      <h2>Gold V-shape necklace<h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="WW2.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'WW2.jpg',)">
+      <h2>Gold open heart pendant</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="WW3.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'WW3.jpg',)">
+      <h2> Gold necklace
+      </h2>
+    </div>
+  </div>   
+  </div>   
+
+  
+    <div class="image-grid">   
+  <div class="image-item">
+    <img src="WW4.jpg" class="grid-image">
+    <div class="overlay" onclick="addToCart('Eye Lashes 1', 'WW4.jpg',)">
+      <h2>Gold crystal necklace</h2>
+    </div>
+  </div>
+
+  <div class="image-item">
+    <img src="WW5.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Eye Lashes 2', 'WW5.jpg',)">
+      <h2>Gold knot necklace</h2>
+    </div>
+  </div>   
+    
+   <div class="image-item">
+    <img src="WW6.jpg" class="grid-image">  
+    <div class="overlay" onclick="addToCart('Lip Oil', 'WW6.jpg',)">
+      <h2></h2>
+    </div>
+  </div>   
+  </div>
+  
+  
+    
+  <div id="image-modal" class="modal">  
+    <span class="close">&times;</span>  
+    <img id="modal-image" src="" alt="Modal Image">  
+    <div id="modal-overlay-content"></div>  
+  </div>  
+  
+  <div class="toast" id="toast">Added to cart ✔</div>  
+  
+  <script src="FleXit.js"></script> 
+</body>  
+</html>

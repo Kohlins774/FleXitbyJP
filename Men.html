@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Men's FleX</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    background: #ffffff;
+    background:
+        linear-gradient(
+            rgba(255,255,255,0.22),
+            rgba(255,255,255,0.22)
+        ),
+        url("bg.png");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+    
+
+
+
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#d4af37;
+    text-align:center;
+}
+
+
+
+/* CATEGORY CONTAINER */
+.categories{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:40px 20px;
+}
+
+/* CARD */
+.category{
+    width:300px;
+    height:180px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#d4af37;
+    color:black;
+
+    border:2px solid #d4af37;
+    border-radius:15px;
+
+    text-align:center;
+    font-size:32px;
+    font-weight:bold;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:all 0.3s ease;
+}
+
+.category:hover{
+    background:black;
+    color:#d4af37;
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.category h2{
+    color:inherit;
+    font-size:25px;
+}
+    .category h4{
+        color: inherit;
+        font-size:25px;
+    }
+
+.categories a{
+    text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    .category{
+        width:150px;
+        height:170px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Men's FleX</div>
+</div>
+
+
+<div class="categories">
+
+    <a href="MW.html">
+        <div class="category">
+            <h2>Outfits / Bags</h2>
+        </div>
+    </a>
+
+    <a href="Glass.html">
+        <div class="category">
+            <h2>Facials</h2>
+        </div>
+    </a>
+
+   <a href="Watch.html">
+    <div class="category">
+        <h4>Watches</h4>
+    </div>
+</a>
+    
+    
+   <a href="MJ.html">
+    <div class="category">
+        <h4>Jewelries</h4>
+    </div>
+</a>
+    
+    
+
+</div>
+
+</body>
+</html>
